@@ -65,6 +65,15 @@ infra:     Docker · Kubernetes · AWS · Azure · GCP · GitHub Actions · Jenk
 
 **AMD** ROCm Certified Associate (2026) · **AWS** Building Language Models, Evaluating LLMs with SageMaker JumpStart, Prompt Engineering (2025) · **IBM** Full Stack Software Developer (2024) · **Microsoft** Azure AI (2024)
 
+<p align="center">
+  <a href="https://devcard.tech?u=Arnobrizwan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./devcard-dark.png">
+      <img src="./devcard-light.png" alt="Arnob Rizwan Ahmad - GitHub stats card" width="620" />
+    </picture>
+  </a>
+</p>
+
 ---
 
 <p align="center">
