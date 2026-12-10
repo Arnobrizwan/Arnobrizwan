@@ -111,7 +111,7 @@ The Quran with five Bangla translations, 36,432 hadith, and prayer times for all
 <summary><b>Moien Delivery</b> 🇱🇺 · food delivery for customers, restaurants and drivers</summary>
 <br>
 
-I built the Angular web client and the React Native mobile app, with real-time order tracking and driver dispatch over REST and WebSockets.
+As part of the team, I worked on the Angular web client and the React Native mobile app, with real-time order tracking and driver dispatch over REST and WebSockets.
 
 <code>Angular</code> <code>React Native</code> <code>Nuxt.js</code> <code>WebSockets</code>
 
