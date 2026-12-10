@@ -1,4 +1,4 @@
-<p align="center"><a href="https://arnobrizwan.github.io"><img src="banner.jpg" alt="Arnob Rizwan Ahmad, Software & AI Engineer" width="100%"></a></p>
+<p align="center"><a href="https://arnobrizwan.github.io"><img src="banner.gif" alt="Arnob Rizwan Ahmad, Software & AI Engineer" width="100%"></a></p>
 
 <p align="center">
   <b>Software &amp; AI Engineer</b> — ERP and business systems, web and mobile apps, and applied LLM tooling.
