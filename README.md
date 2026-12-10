@@ -1,7 +1,7 @@
 <h1 align="center">Arnob Rizwan Ahmad</h1>
 
 <p align="center">
-  <b>AI / LLM Engineer</b> — agentic systems, RAG, and the evaluation infrastructure that keeps them honest.
+  <b>Software &amp; AI Engineer</b> — ERP and business systems, web and mobile apps, and applied LLM tooling.
 </p>
 
 <p align="center">
@@ -13,31 +13,37 @@
 
 ---
 
-I build LLM systems with the same operational discipline as backend software — agentic workflows, retrieval over FAISS and pgvector, and evaluation harnesses with blinded judges so a change can be *measured* rather than argued about. Software Engineering graduate of **Universiti Teknologi Malaysia** (July 2026, First Class), currently **Agentic AI Engineer at BLOOMTECH, Inc.** and **ERP Developer at Hirdaramani Bangladesh**. Certified **AMD ROCm Associate**. Previously shipped production software for clients in the US, Luxembourg, Bangladesh and Malaysia.
+I build and run production systems end to end: ERP and business platforms, web and mobile apps, and LLM tooling measured with real evaluation. Currently **ERP Developer at Hirdaramani Bangladesh**. Contributor to the open-source **[Orca](https://github.com/stablyai/orca)** agent IDE, with six fixes merged. Software Engineering graduate of **Universiti Teknologi Malaysia** (July 2026, First Class) and certified **AMD ROCm Associate**. I've shipped work for clients in Bangladesh, Malaysia, the USA, Luxembourg, Spain and Canada.
 
 ```console
 $ whoami --now
-role      Agentic AI Engineer @ BLOOMTECH  ·  ERP Developer @ Hirdaramani
+role      ERP Developer @ Hirdaramani  ·  Orca open-source contributor
 based     Chittagong, Bangladesh  ·  open to Dhaka & remote
-building  agentic workflows · RAG · LLM evaluation · FastAPI backends
-proof     70% -> 78.9% accuracy, -20% latency  (AI News HUD, production)
-open_to   AI/LLM engineering · agents & evaluation · Python backend
+building  ERP & business systems · web & mobile apps · applied LLM tooling
+proof     6 fixes merged in stablyai/orca  ·  70% -> 78.9% accuracy, -20% latency (AI News HUD)
+side      founder of Garowal Express (courier startup, pre-launch)
 ```
+
+## Open source
+
+**[Orca](https://github.com/stablyai/orca)** by Stably AI — an open-source IDE for running Claude Code, Codex and other coding agents side by side. Six of my fixes are merged into the main app: tab keyboard activation, find-bar stepping, terminal split ratio, Draw undo, browser history and the docs. Each one reproduced in the real app, covered by a failing test first, and taken through code review. [My pull requests →](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AArnobrizwan)
 
 ## Shipped
 
-Products with a URL or an install — not repositories.
+Products with a URL, an install, or real users — not repositories. My five strongest come first.
 
 | | What it is | |
 |---|---|---|
-| **Al-Ibadah** 🇧🇩 | Bangla-first Islamic reference site — the Quran with five Bangla translations, three tafsirs and ten reciters, **36,432 hadith**, duas, prayer times and qibla for **all 64 districts**, and an `/ask` assistant that retrieves over a hand-written, source-cited corpus in the browser and refuses rather than invents. Static build, 141 prerendered routes. | [alibadahfoundation.com](https://alibadahfoundation.com) |
+| **ATURRR** 🇲🇾 | Platform for a financing consultancy: public site, separate portals for customers, office staff, agents and bankers, and a Flutter customer app (in testing). Four languages. React + Vite on Firebase. | [aturrr.com](https://aturrr.com) |
+| **KEPZ Medical Centre ERP** 🇧🇩 | Internal hospital ERP for about 75 staff — attendance, leave, payroll, provident fund, loans, accounts and medical stores, in English and Bangla, with encrypted offline entry. Docker, PostgreSQL 16 and Caddy on a VPS. | Internal system |
+| **Lab Test Management System** 🏭 | At Hirdaramani: lab tests from request through approval, lab work, reporting and payment, with reports in five languages. ASP.NET Core (Clean Architecture, CQRS), Angular, SQL Server. | Company system |
+| **Al-Ibadah** 🇧🇩 | Bangla-first Islamic reference site — the Quran with five Bangla translations, **36,432 hadith**, prayer times for **all 64 districts**, and an `/ask` assistant that retrieves over a hand-written, source-cited corpus and refuses rather than invents. 141 prerendered routes. | [alibadahfoundation.com](https://alibadahfoundation.com) |
+| **The Collab** 🇨🇦 | Member portal and admin panel for a Greater Vancouver business collective — partner directory, events, member login, sponsor guides behind sign-in. Cloudflare Workers, D1, R2. | [collab.thebrandvault.agency](https://collab.thebrandvault.agency/) |
 | **Moien Delivery** 🇱🇺 | Luxembourg food-delivery platform, three user roles. I built the Angular web client and the React Native app — real-time tracking and driver dispatch over REST + WebSockets. | Play Store · App Store |
-| **MOMS Oil Change** 🇺🇸 | Live production site for a Philadelphia fleet-maintenance business. Nav redesign, three product pages, SEO overhaul. | [momsoilchange.com](https://momsoilchange.com) |
-| **Best Auto Rentals** | Car rental platform — booking flow, admin dashboard, provider-agnostic AI concierge with output validation. 80 tests across 20 suites. | [bestauto-rentals.vercel.app](https://bestauto-rentals.vercel.app) |
-| **SafeCurve** | Three.js blind-curve driving simulation behind a road-safety study, packaged to a 4 MB offline Android APK. | [safecurve-sim.vercel.app](https://safecurve-sim.vercel.app) |
+| **School Care App** 🇧🇩 | School management system adopted by **40 schools** in Sylhet. React admin + React Native app (in closed testing), role-targeted push. | Private distribution |
+| **ShopLocalr** | Flutter local-commerce app — QR deal redemption, Gemini recommendations, offline-first caching. On the App Store (US, Malaysia, UK). | Client app |
+| **MOMS Oil Change** 🇺🇸 | Live production site for a Philadelphia mobile oil-change business. Nav redesign, three product pages, SEO overhaul. | [momsoilchange.com](https://momsoilchange.com) |
 | **PhotoniX Research** | Production site for a photonics research group — publications, team, recruitment. | [photonixresearch.com](https://photonixresearch.com) |
-| **School Care App** 🇧🇩 | School management system in daily use across **40 schools** in Sylhet. React admin + React Native app, role-targeted push. | Private distribution |
-| **ShopLocalr** 🇲🇾 | Flutter local-commerce app — QR deal redemption, Gemini recommendations, offline-first Hive caching. | Client deployment |
 
 ## Selected work
 
@@ -47,6 +53,8 @@ Products with a URL or an install — not repositories.
 | [Self-Improving Prompt API](https://github.com/Arnobrizwan/Self-Improving-Prompt-Optimization-Api) | CI/CD for prompts — a semver-versioned registry that runs failure analysis, generates candidates, A/B-evaluates them with a **blinded LLM judge**, and auto-promotes winners per YAML rules. |
 | [Terminal Coding Agent](https://github.com/Arnobrizwan/Terminal-Based-Coding-Agent) | Pip-installable CLI agent that plans edits, applies them through a diff manager, and executes inside **E2B Firecracker microVMs** — with guardrails that scan for leaked credentials before any write. |
 | [CrisisCohort](https://github.com/Arnobrizwan/-CrisisCohort) | Climate-resilience platform for smallholder farmers — 10+ specialised AWS Bedrock agents on Lambda, plus an on-chain water-rights contract. |
+| [Best Auto Rentals](https://bestauto-rentals.vercel.app) | Live demo of a car rental platform — booking flow, admin dashboard, and a provider-agnostic AI concierge with output validation. 80 tests across 20 suites. |
+| [SafeCurve](https://safecurve-sim.vercel.app) | Three.js blind-curve driving simulation for a road-safety study, packaged as a 4 MB offline Android APK. |
 | [ZeroWaste Hub](https://github.com/Arnobrizwan/ZeroWaste-Hub) | Food-rescue app for Malaysia — Gemini vision grades dish quality and halal status, with an on-device TFLite fallback. Signed APK and IPA shipped. |
 
 ## Stack
