@@ -11,6 +11,10 @@
   <a href="mailto:arnobrizwan23@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-A8431F?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=1C1A17" alt="Email" /></a>
 </p>
 
+<p align="center">
+  <a href="#github-activity">Activity</a> · <a href="#open-source">Open source</a> · <a href="#shipped">Shipped</a> · <a href="#selected-work">Selected work</a> · <a href="#stack">Stack</a> · <a href="#credentials">Credentials</a>
+</p>
+
 ---
 
 I build and run production systems end to end: ERP and business platforms, web and mobile apps, and LLM tooling measured with real evaluation. Currently **ERP Developer at Hirdaramani Bangladesh**. I contribute to the open-source **[Orca](https://github.com/stablyai/orca)** agent IDE. I studied Software Engineering at **Universiti Teknologi Malaysia** and hold the **AMD ROCm Certified Associate** credential. I've shipped work for clients in Bangladesh, Malaysia, the USA, Luxembourg, Spain and Canada.
@@ -42,34 +46,230 @@ side      founder of Garowal Express (courier startup, pre-launch)
 
 ## Shipped
 
-Products with a URL, an install, or real users — not repositories. My five strongest come first.
+Products with a URL, an install, or real users. Click a project to open it.
 
-| | What it is | |
-|---|---|---|
-| **ATURRR** 🇲🇾 | Platform for a financing consultancy: public site, separate portals for customers, office staff, agents and bankers, and a Flutter customer app (in testing). Four languages. React + Vite on Firebase. | [aturrr.com](https://aturrr.com) |
-| **KEPZ Medical Centre ERP** 🇧🇩 | Internal hospital ERP for about 75 staff — attendance, leave, payroll, provident fund, loans, accounts and medical stores, in English and Bangla, with encrypted offline entry. Docker, PostgreSQL 16 and Caddy on a VPS. | Internal system |
-| **Lab Test Management System** 🏭 | At Hirdaramani: lab tests from request through approval, lab work, reporting and payment, with reports in five languages. ASP.NET Core (Clean Architecture, CQRS), Angular, SQL Server. | Company system |
-| **Al-Ibadah** 🇧🇩 | Bangla-first Islamic reference site — the Quran with five Bangla translations, **36,432 hadith**, prayer times for **all 64 districts**, and an `/ask` assistant that retrieves over a hand-written, source-cited corpus and refuses rather than invents. 141 prerendered routes. | [alibadahfoundation.com](https://alibadahfoundation.com) |
-| **The Collab** 🇨🇦 | Member portal and admin panel for a Greater Vancouver business collective — partner directory, events, member login, sponsor guides behind sign-in. Cloudflare Workers, D1, R2. | [collab.thebrandvault.agency](https://collab.thebrandvault.agency/) |
-| **Moien Delivery** 🇱🇺 | Luxembourg food-delivery platform, three user roles. I built the Angular web client and the React Native app — real-time tracking and driver dispatch over REST + WebSockets. | Play Store · App Store |
-| **School Care App** 🇧🇩 | School management system adopted by **40 schools** in Sylhet. React admin + React Native app (in closed testing), role-targeted push. | Private distribution |
-| **ShopLocalr** | Flutter local-commerce app — QR deal redemption, Gemini recommendations, offline-first caching. On the App Store (US, Malaysia, UK). | Client app |
-| **MOMS Oil Change** 🇺🇸 | Live production site for a Philadelphia mobile oil-change business. Nav redesign, three product pages, SEO overhaul. | [momsoilchange.com](https://momsoilchange.com) |
-| **PhotoniX Research** | Production site for a photonics research group — publications, team, recruitment. | [photonixresearch.com](https://photonixresearch.com) |
+<details open>
+<summary><b>ATURRR</b> 🇲🇾 · financing consultancy platform</summary>
+<br>
+
+Public site, separate portals for customers, office staff, agents and bankers, and a Flutter customer app (in testing). Four languages.
+
+<code>React</code> <code>Vite</code> <code>Firebase</code> <code>Flutter</code>
+
+<a href="https://aturrr.com"><img src="https://img.shields.io/badge/Visit%20aturrr.com-C4532F?style=flat-square" alt="Visit aturrr.com"></a>
+
+</details>
+
+<details>
+<summary><b>KEPZ Medical Centre ERP</b> 🇧🇩 · internal hospital ERP</summary>
+<br>
+
+Hospital ERP for about 75 staff: attendance, leave, payroll, provident fund, loans, accounts and medical stores, in English and Bangla, with encrypted offline entry.
+
+<code>Docker</code> <code>PostgreSQL 16</code> <code>Caddy</code> <code>VPS</code>
+
+<sub>Internal system, no public link</sub>
+
+</details>
+
+<details>
+<summary><b>Lab Test Management System</b> 🏭 · lab workflow system at Hirdaramani</summary>
+<br>
+
+Lab tests from request through approval, lab work, reporting and payment, with reports in five languages.
+
+<code>ASP.NET Core</code> <code>Clean Architecture</code> <code>CQRS</code> <code>Angular</code> <code>SQL Server</code>
+
+<sub>Company system, no public link</sub>
+
+</details>
+
+<details>
+<summary><b>Al-Ibadah</b> 🇧🇩 · Bangla-first Islamic reference site</summary>
+<br>
+
+The Quran with five Bangla translations, **36,432 hadith**, prayer times for **all 64 districts**, and an `/ask` assistant that retrieves over a hand-written, source-cited corpus and refuses rather than invents. 141 prerendered routes.
+
+<code>React</code> <code>Vite</code> <code>TypeScript</code> <code>Static prerendering</code>
+
+<a href="https://alibadahfoundation.com"><img src="https://img.shields.io/badge/Visit%20alibadahfoundation.com-C4532F?style=flat-square" alt="Visit alibadahfoundation.com"></a>
+
+</details>
+
+<details>
+<summary><b>The Collab</b> 🇨🇦 · member portal for a Vancouver business collective</summary>
+<br>
+
+Partner directory, events, member login, and sponsor guides behind sign-in, plus the admin panel that runs it.
+
+<code>Cloudflare Workers</code> <code>D1</code> <code>R2</code>
+
+<a href="https://collab.thebrandvault.agency/"><img src="https://img.shields.io/badge/Visit%20The%20Collab-C4532F?style=flat-square" alt="Visit The Collab"></a>
+
+</details>
+
+<details>
+<summary><b>Moien Delivery</b> 🇱🇺 · food-delivery platform, three user roles</summary>
+<br>
+
+I built the Angular web client and the React Native app, with real-time tracking and driver dispatch over REST and WebSockets.
+
+<code>Angular</code> <code>React Native</code> <code>Nuxt.js</code> <code>WebSockets</code>
+
+<sub>On Google Play and the App Store</sub>
+
+</details>
+
+<details>
+<summary><b>School Care App</b> 🇧🇩 · school management system</summary>
+<br>
+
+Adopted by **40 schools** in Sylhet. React admin dashboard and a React Native app (in closed testing) with role-targeted push notifications.
+
+<code>React</code> <code>React Native</code> <code>Cloud Functions</code> <code>FCM</code>
+
+<sub>Private distribution</sub>
+
+</details>
+
+<details>
+<summary><b>ShopLocalr</b>  · local-commerce mobile app</summary>
+<br>
+
+QR deal redemption, Gemini recommendations, and offline-first caching. On the App Store (US, Malaysia, UK).
+
+<code>Flutter</code> <code>Firebase</code> <code>Gemini</code> <code>Hive</code>
+
+<sub>Client app</sub>
+
+</details>
+
+<details>
+<summary><b>MOMS Oil Change</b> 🇺🇸 · production site for a Philadelphia business</summary>
+<br>
+
+Navigation redesign, three product pages, and an SEO overhaul.
+
+<code>Next.js</code> <code>React</code> <code>TypeScript</code>
+
+<a href="https://momsoilchange.com"><img src="https://img.shields.io/badge/Visit%20momsoilchange.com-C4532F?style=flat-square" alt="Visit momsoilchange.com"></a>
+
+</details>
+
+<details>
+<summary><b>PhotoniX Research</b>  · site for a photonics research group</summary>
+<br>
+
+Publications, team, and recruitment pages.
+
+<code>Web</code>
+
+<a href="https://photonixresearch.com"><img src="https://img.shields.io/badge/Visit%20photonixresearch.com-C4532F?style=flat-square" alt="Visit photonixresearch.com"></a>
+
+</details>
 
 ## Selected work
 
-| Project | What makes it interesting |
-|---|---|
-| [Autonomous ML Agent](https://github.com/Arnobrizwan/Autonomous-ML-Agent) | An LLM planner proposes modelling strategies under a time budget; Optuna tunes, ensembles get built, SHAP explains the winner. Ships with model cards and a FastAPI inference service. |
-| [Self-Improving Prompt API](https://github.com/Arnobrizwan/Self-Improving-Prompt-Optimization-Api) | CI/CD for prompts — a semver-versioned registry that runs failure analysis, generates candidates, A/B-evaluates them with a **blinded LLM judge**, and auto-promotes winners per YAML rules. |
-| [Terminal Coding Agent](https://github.com/Arnobrizwan/Terminal-Based-Coding-Agent) | Pip-installable CLI agent that plans edits, applies them through a diff manager, and executes inside **E2B Firecracker microVMs** — with guardrails that scan for leaked credentials before any write. |
-| [CrisisCohort](https://github.com/Arnobrizwan/-CrisisCohort) | Climate-resilience platform for smallholder farmers — 10+ specialised AWS Bedrock agents on Lambda, plus an on-chain water-rights contract. |
-| [Best Auto Rentals](https://bestauto-rentals.vercel.app) | Live demo of a car rental platform — booking flow, admin dashboard, and a provider-agnostic AI concierge with output validation. 80 tests across 20 suites. |
-| [SafeCurve](https://safecurve-sim.vercel.app) | Three.js blind-curve driving simulation for a road-safety study, packaged as a 4 MB offline Android APK. |
-| [ZeroWaste Hub](https://github.com/Arnobrizwan/ZeroWaste-Hub) | Food-rescue app for Malaysia — Gemini vision grades dish quality and halal status, with an on-device TFLite fallback. Signed APK and IPA shipped. |
+Engineering projects with code you can read.
+
+<details>
+<summary><b>Autonomous ML Agent</b>  · LLM-planned AutoML</summary>
+<br>
+
+An LLM planner proposes modelling strategies under a time budget; Optuna tunes, ensembles get built, and SHAP explains the winner. Ships with model cards and a FastAPI inference service.
+
+<code>Python</code> <code>Optuna</code> <code>SHAP</code> <code>FastAPI</code>
+
+<a href="https://github.com/Arnobrizwan/Autonomous-ML-Agent"><img src="https://img.shields.io/badge/Open%20repository-C4532F?style=flat-square" alt="Open repository"></a>
+
+</details>
+
+<details>
+<summary><b>Self-Improving Prompt API</b>  · CI/CD for prompts</summary>
+<br>
+
+A semver-versioned registry that runs failure analysis, generates candidates, A/B-evaluates them with a **blinded LLM judge**, and auto-promotes winners per YAML rules.
+
+<code>Python</code> <code>LLM evals</code> <code>A/B testing</code>
+
+<a href="https://github.com/Arnobrizwan/Self-Improving-Prompt-Optimization-Api"><img src="https://img.shields.io/badge/Open%20repository-C4532F?style=flat-square" alt="Open repository"></a>
+
+</details>
+
+<details>
+<summary><b>Terminal Coding Agent</b>  · pip-installable CLI agent</summary>
+<br>
+
+Plans edits, applies them through a diff manager, and executes inside **E2B Firecracker microVMs**, with guardrails that scan for leaked credentials before any write.
+
+<code>Python</code> <code>E2B</code> <code>CLI</code>
+
+<a href="https://github.com/Arnobrizwan/Terminal-Based-Coding-Agent"><img src="https://img.shields.io/badge/Open%20repository-C4532F?style=flat-square" alt="Open repository"></a>
+
+</details>
+
+<details>
+<summary><b>CrisisCohort</b>  · climate resilience for smallholder farmers</summary>
+<br>
+
+10+ specialised AWS Bedrock agents on Lambda, plus an on-chain water-rights contract.
+
+<code>AWS Bedrock</code> <code>Lambda</code> <code>Smart contract</code>
+
+<a href="https://github.com/Arnobrizwan/-CrisisCohort"><img src="https://img.shields.io/badge/Open%20repository-C4532F?style=flat-square" alt="Open repository"></a>
+
+</details>
+
+<details>
+<summary><b>Best Auto Rentals</b>  · car rental platform demo</summary>
+<br>
+
+Booking flow, admin dashboard, and a provider-agnostic AI concierge with output validation. 80 tests across 20 suites.
+
+<code>Next.js</code> <code>AI concierge</code> <code>Testing</code>
+
+<a href="https://bestauto-rentals.vercel.app"><img src="https://img.shields.io/badge/Open%20live%20demo-C4532F?style=flat-square" alt="Open live demo"></a>
+
+</details>
+
+<details>
+<summary><b>SafeCurve</b>  · road-safety driving simulation</summary>
+<br>
+
+Three.js blind-curve simulation for a road-safety study, packaged as a 4 MB offline Android APK.
+
+<code>Three.js</code> <code>WebGL</code> <code>Android</code>
+
+<a href="https://safecurve-sim.vercel.app"><img src="https://img.shields.io/badge/Open%20live%20demo-C4532F?style=flat-square" alt="Open live demo"></a>
+
+</details>
+
+<details>
+<summary><b>ZeroWaste Hub</b>  · food-rescue app for Malaysia</summary>
+<br>
+
+Gemini vision grades dish quality and halal status, with an on-device TFLite fallback. Signed APK and IPA shipped.
+
+<code>Flutter</code> <code>Gemini Vision</code> <code>TFLite</code>
+
+<a href="https://github.com/Arnobrizwan/ZeroWaste-Hub"><img src="https://img.shields.io/badge/Open%20repository-C4532F?style=flat-square" alt="Open repository"></a>
+
+</details>
 
 ## Stack
+
+<p>
+<a href="https://github.com/Arnobrizwan?tab=repositories&language=python"><img src="https://img.shields.io/badge/Python-1C1A17?style=flat-square" alt="Python repositories"></a>
+<a href="https://github.com/Arnobrizwan?tab=repositories&language=typescript"><img src="https://img.shields.io/badge/TypeScript-1C1A17?style=flat-square" alt="TypeScript repositories"></a>
+<a href="https://github.com/Arnobrizwan?tab=repositories&language=javascript"><img src="https://img.shields.io/badge/JavaScript-1C1A17?style=flat-square" alt="JavaScript repositories"></a>
+<a href="https://github.com/Arnobrizwan?tab=repositories&language=dart"><img src="https://img.shields.io/badge/Dart-1C1A17?style=flat-square" alt="Dart repositories"></a>
+<a href="https://github.com/Arnobrizwan?tab=repositories&language=java"><img src="https://img.shields.io/badge/Java-1C1A17?style=flat-square" alt="Java repositories"></a>
+<a href="https://github.com/Arnobrizwan?tab=repositories&language=c%23"><img src="https://img.shields.io/badge/C%23-1C1A17?style=flat-square" alt="C# repositories"></a>
+</p>
+<sub>Click a language to see my repositories in it.</sub>
+
+<details>
+<summary><b>Full stack list</b></summary>
 
 ```yaml
 languages: Python · SQL · TypeScript · JavaScript · C# · Java · Dart
@@ -80,6 +280,8 @@ backend:   Python · FastAPI · Django REST · Node.js · Express · NestJS · A
 frontend:  TypeScript · React · Next.js · Angular · React Native · Flutter
 infra:     Docker · Kubernetes · AWS · Azure · GCP · GitHub Actions · Jenkins
 ```
+
+</details>
 
 ## Credentials
 
