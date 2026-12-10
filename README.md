@@ -194,7 +194,7 @@ Booking flow, admin dashboard and an AI concierge whose answers are validated be
 </details>
 
 <details>
-<summary><b>Self-Improving Prompt API</b> · versioned prompts with A/B tests · <i>prototype</i></summary>
+<summary><b>Self-Improving Prompt API</b> · versioned prompts with A/B tests · <i>prototype, CI</i></summary>
 <br>
 
 Prompt registry that tests each revision with a blinded LLM judge before promoting it.
@@ -206,7 +206,7 @@ Prompt registry that tests each revision with a blinded LLM judge before promoti
 </details>
 
 <details>
-<summary><b>Terminal Coding Agent</b> · CLI coding agent · <i>prototype</i></summary>
+<summary><b>Terminal Coding Agent</b> · CLI coding agent · <i>prototype, CI, 37 tests</i></summary>
 <br>
 
 Plans edits, applies diffs and runs code inside E2B microVMs, with a credential scan before any write.
@@ -218,7 +218,7 @@ Plans edits, applies diffs and runs code inside E2B microVMs, with a credential 
 </details>
 
 <details>
-<summary><b>Autonomous ML Agent</b> · AutoML for CSV data · <i>prototype</i></summary>
+<summary><b>Autonomous ML Agent</b> · AutoML for CSV data · <i>prototype, CI</i></summary>
 <br>
 
 LLM planning, Optuna tuning, SHAP explanations and FastAPI serving.
