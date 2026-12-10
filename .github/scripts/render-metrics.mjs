@@ -95,13 +95,13 @@ parts.push(`<defs><radialGradient id="fade" cx="50%" cy="50%" r="50%"><stop offs
 parts.push(`<image href="data:image/jpeg;base64,${art}" x="${W - 200}" y="6" width="166" height="134" preserveAspectRatio="xMidYMid slice" mask="url(#artMask)" class="art"/>`);
 parts.push('<g transform="translate(0,46)">');
 // Stat tiles
-const tiles = [[fmt(totalYear), 'contributions, 1 year'], [String(activeDays), 'active days'], [String(user.public_repos), 'public repos'], [String(stars), 'stars earned'], [String(orcaMerged), 'Orca PRs merged']];
-const tw = (W - 64 - 4 * 12) / 5;
+const tiles = [[fmt(totalYear), 'contributions, 1 year'], [String(activeDays), 'active days'], [String(user.public_repos), 'public repos'], [String(orcaMerged), 'Orca PRs merged']];
+const tw = (W - 64 - 3 * 12) / 4;
 tiles.forEach(([v, l], i) => {
   const x = 32 + i * (tw + 12);
   parts.push(`<g class="tile" style="animation-delay:${i * 90}ms">`);
   parts.push(`<rect x="${x}" y="96" width="${tw}" height="74" rx="12" fill="${C.paper}" stroke="${C.line}"/>`);
-  parts.push(`<text x="${x + 16}" y="132" ${S} font-size="27" font-weight="400" letter-spacing="-0.6" fill="${i === 4 ? C.terra : C.ink}">${esc(v)}</text>`);
+  parts.push(`<text x="${x + 16}" y="132" ${S} font-size="27" font-weight="400" letter-spacing="-0.6" fill="${i === 3 ? C.terra : C.ink}">${esc(v)}</text>`);
   parts.push(`<text x="${x + 16}" y="155" ${F} font-size="11.5" fill="${C.muted}">${esc(l)}</text>`);
   parts.push('</g>');
 });
