@@ -25,8 +25,8 @@
 </g>
 <g class="tile" style="animation-delay:180ms">
 <rect x="653" y="96" width="195" height="74" rx="12" fill="#FBF8F2" stroke="#DDD4C5"/>
-<text x="669" y="132" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="400" letter-spacing="-0.6" fill="#C4532F">9</text>
-<text x="669" y="155" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#6B655C">Orca fixes on main</text>
+<text x="669" y="132" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="400" letter-spacing="-0.6" fill="#C4532F">2 + 7</text>
+<text x="669" y="155" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#6B655C">Orca PRs merged + co-authored</text>
 </g>
 <text x="32" y="206" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#1C1A17">Contribution calendar</text>
 <rect x="32.0" y="220.0" width="11" height="11" rx="2" fill="#F1CDBE" class="cell" style="animation-delay:200ms"/>

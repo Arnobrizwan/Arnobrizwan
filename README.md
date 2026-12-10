@@ -11,7 +11,7 @@
   <a href="#proof-at-a-glance">Proof</a> · <a href="#featured-projects">Featured</a> · <a href="#github-activity">Activity</a> · <a href="#more-shipped-work">Shipped</a> · <a href="#code-you-can-read">Code</a> · <a href="#open-source">Open source</a> · <a href="#stack">Stack</a>
 </p>
 
-I'm a software engineer in Chittagong, Bangladesh. I work full-time at **Hirdaramani Bangladesh** (also my final-semester industrial training for UTM), building ERP software: business workflows, reports and integrations in ASP.NET Core, Angular and SQL Server. On GitHub I publish applied LLM systems that come with tests, CI and measured results.
+I'm a software engineer in Chattogram, Bangladesh. I work full-time at **Hirdaramani Bangladesh** (also my final-semester industrial training for UTM), building ERP software: business workflows, reports and integrations in ASP.NET Core, Angular and SQL Server. On GitHub I publish applied LLM systems that come with tests, CI and measured results.
 
 **Looking for:** backend, full-stack or applied AI engineering roles, remote or in Dhaka.
 
