@@ -70,7 +70,7 @@ Member portal and admin panel.
 </details>
 
 <details>
-<summary><b>KEPZ Medical Centre ERP</b> 🇧🇩 · staff ERP for a hospital in Chattogram</summary>
+<summary><b>KEPZ Medical Centre ERP</b> 🇧🇩 · staff ERP for a hospital in Chattogram · <i>deployed Nov 2026</i></summary>
 <br>
 
 I built and deployed this system for the medical centre in the Karnaphuli Export Processing Zone. It covers attendance, leave, payroll, provident fund, loans, accounts and medical stores for about 75 staff, in English and Bangla, with encrypted offline entry.
@@ -105,6 +105,20 @@ The Quran with five Bangla translations, 36,432 hadith, and prayer times for all
   <img src="./github-metrics.svg" width="100%" alt="GitHub metrics for Arnobrizwan: contributions, contribution calendar, languages and recent activity">
 </p>
 
+## Current work
+
+<details>
+<summary><b>Lab Test Management System</b> 🏭 · lab workflow at Hirdaramani · <i>company system, in progress</i></summary>
+<br>
+
+Lab tests from request to approval, reporting and payment.
+
+<code>ASP.NET Core</code> <code>CQRS</code> <code>Angular</code> <code>SQL Server</code>
+
+Private company code. For a public sample of how I build this stack, see [LeaveFlow](https://github.com/Arnobrizwan/LeaveFlow).
+
+</details>
+
 ## More shipped work
 
 <details>
@@ -116,18 +130,6 @@ As part of the team, I worked on the Angular web client and the React Native mob
 <code>Angular</code> <code>React Native</code> <code>Nuxt.js</code> <code>WebSockets</code>
 
 [Google Play](https://play.google.com/store/apps/details?id=com.moien.moien_user_app) · [App Store](https://apps.apple.com/us/app/moien-food-delivery/id6778914567) · [moiendelivery.lu](https://moiendelivery.lu)
-
-</details>
-
-<details>
-<summary><b>Lab Test Management System</b> 🏭 · lab workflow at Hirdaramani · <i>company system, in progress</i></summary>
-<br>
-
-Lab tests from request to approval, reporting and payment.
-
-<code>ASP.NET Core</code> <code>CQRS</code> <code>Angular</code> <code>SQL Server</code>
-
-Private company code. For a public sample of how I build this stack, see [LeaveFlow](https://github.com/Arnobrizwan/LeaveFlow).
 
 </details>
 
