@@ -20,7 +20,7 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 | What | Evidence |
 | :--- | :--- |
 | **15 applied LLM systems** with 494 tests and CI, measured on offline fixtures | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) |
-| **Mobile apps in both stores** for a Luxembourg delivery company | [Google Play](https://play.google.com/store/apps/details?id=com.moien.moien_user_app) · [App Store](https://apps.apple.com/us/app/moien-food-delivery/id6778914567) |
+| **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
 | **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [kepzmedical.systems](https://kepzmedical.systems) (staff login only) |
 | **Fixes merged upstream** in Orca, an open-source agent IDE | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [#62884](https://github.com/stablyai/orca/pull/62884) |
 
@@ -43,7 +43,31 @@ Retrieval, structured output, evaluation, caching, routing, guardrails, streamin
 
 </details>
 
-<details open>
+<details>
+<summary><b>ATURRR</b> 🇲🇾 · platform for a financing consultancy · <i>live</i></summary>
+<br>
+
+Portals for customers, staff, agents and bankers. The Flutter app is in testing.
+
+<code>React</code> <code>Firebase</code> <code>Flutter</code>
+
+[aturrr.com](https://aturrr.com)
+
+</details>
+
+<details>
+<summary><b>The Collab</b> 🇨🇦 · member portal for a Vancouver business collective · <i>live</i></summary>
+<br>
+
+Member portal and admin panel.
+
+<code>Cloudflare Workers</code> <code>D1</code> <code>R2</code>
+
+[collab.thebrandvault.agency](https://collab.thebrandvault.agency/)
+
+</details>
+
+<details>
 <summary><b>KEPZ Medical Centre ERP</b> 🇧🇩 · staff ERP for a hospital in Chattogram</summary>
 <br>
 
@@ -52,18 +76,6 @@ I built and deployed this system for the medical centre in the Karnaphuli Export
 <code>Docker</code> <code>PostgreSQL 16</code> <code>Caddy</code> <code>VPS</code>
 
 [kepzmedical.systems](https://kepzmedical.systems) (staff login) · code is private
-
-</details>
-
-<details open>
-<summary><b>Moien Delivery</b> 🇱🇺 · food delivery for customers, restaurants and drivers</summary>
-<br>
-
-I built the Angular web client and the React Native mobile app, with real-time order tracking and driver dispatch over REST and WebSockets.
-
-<code>Angular</code> <code>React Native</code> <code>Nuxt.js</code> <code>WebSockets</code>
-
-[Google Play](https://play.google.com/store/apps/details?id=com.moien.moien_user_app) · [App Store](https://apps.apple.com/us/app/moien-food-delivery/id6778914567) · [moiendelivery.lu](https://moiendelivery.lu)
 
 </details>
 
@@ -88,14 +100,14 @@ The Quran with five Bangla translations, 36,432 hadith, and prayer times for all
 ## More shipped work
 
 <details>
-<summary><b>ATURRR</b> 🇲🇾 · platform for a financing consultancy · <i>live</i></summary>
+<summary><b>Moien Delivery</b> 🇱🇺 · food delivery for customers, restaurants and drivers</summary>
 <br>
 
-Portals for customers, staff, agents and bankers. The Flutter app is in testing.
+I built the Angular web client and the React Native mobile app, with real-time order tracking and driver dispatch over REST and WebSockets.
 
-<code>React</code> <code>Firebase</code> <code>Flutter</code>
+<code>Angular</code> <code>React Native</code> <code>Nuxt.js</code> <code>WebSockets</code>
 
-[aturrr.com](https://aturrr.com)
+[Google Play](https://play.google.com/store/apps/details?id=com.moien.moien_user_app) · [App Store](https://apps.apple.com/us/app/moien-food-delivery/id6778914567) · [moiendelivery.lu](https://moiendelivery.lu)
 
 </details>
 
@@ -108,18 +120,6 @@ Lab tests from request to approval, reporting and payment.
 <code>ASP.NET Core</code> <code>CQRS</code> <code>Angular</code> <code>SQL Server</code>
 
 Private company code
-
-</details>
-
-<details>
-<summary><b>The Collab</b> 🇨🇦 · member portal for a Vancouver business collective · <i>live</i></summary>
-<br>
-
-Member portal and admin panel.
-
-<code>Cloudflare Workers</code> <code>D1</code> <code>R2</code>
-
-[collab.thebrandvault.agency](https://collab.thebrandvault.agency/)
 
 </details>
 
