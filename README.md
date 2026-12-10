@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="#proof-at-a-glance">Proof</a> · <a href="#github-activity">Activity</a> · <a href="#featured-projects">Featured</a> · <a href="#more-shipped-work">Shipped</a> · <a href="#code-you-can-read">Code</a> · <a href="#open-source">Open source</a> · <a href="#stack">Stack</a>
+  <a href="#proof-at-a-glance">Proof</a> · <a href="#featured-projects">Featured</a> · <a href="#github-activity">Activity</a> · <a href="#more-shipped-work">Shipped</a> · <a href="#code-you-can-read">Code</a> · <a href="#open-source">Open source</a> · <a href="#stack">Stack</a>
 </p>
 
 I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh** I build ERP software: business workflows, reports and integrations in ASP.NET Core, Angular and SQL Server. On GitHub I publish applied LLM systems that come with tests, CI and measured results.
@@ -19,16 +19,10 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 
 | What | Evidence |
 | :--- | :--- |
-| **15 applied LLM systems** with 494 tests and CI | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) |
+| **15 applied LLM systems** with 494 tests and CI, measured on offline fixtures | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) |
 | **Mobile apps in both stores** for a Luxembourg delivery company | [Google Play](https://play.google.com/store/apps/details?id=com.moien.moien_user_app) · [App Store](https://apps.apple.com/us/app/moien-food-delivery/id6778914567) |
-| **Hospital ERP in daily use** by staff at the KEPZ Medical Centre | [kepzmedical.systems](https://kepzmedical.systems) (staff login) |
+| **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [kepzmedical.systems](https://kepzmedical.systems) (staff login only) |
 | **Fixes merged upstream** in Orca, an open-source agent IDE | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [#62884](https://github.com/stablyai/orca/pull/62884) |
-
-## GitHub activity
-
-<p align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub metrics for Arnobrizwan: contributions, contribution calendar, languages and recent activity">
-</p>
 
 ## Featured projects
 
@@ -36,10 +30,10 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 <summary><b>Applied LLM Systems</b> · fifteen LLM systems, each tested and measured</summary>
 <br>
 
-Retrieval, structured output, evaluation, caching, routing, guardrails, streaming and more. Each system runs offline on a plain Python install, with no API key, and CI fails the build if that stops being true.
+Retrieval, structured output, evaluation, caching, routing, guardrails, streaming and more. Each system runs offline on a plain Python install, with no API key, and CI fails the build if that stops being true. The numbers below come from the repo's own fixtures (a deterministic stand-in model, a 20-document corpus and 44 simulated requests), so they show that the engineering works, not how a production model performs.
 
 - Reranking lifted retrieval recall@1 from **0.67 to 0.93**.
-- The routing gateway was **55.7% cheaper** than always using the large model and served all 44 requests during a simulated outage.
+- The routing gateway was **55.7% cheaper** than always using the large model on the simulated workload, and served all 44 requests during a simulated outage.
 - The evaluation gate passes a small quality drop (-0.087) and blocks a large one (-0.522).
 
 <a href="https://github.com/Arnobrizwan/applied-llm-systems/actions"><img src="https://github.com/Arnobrizwan/applied-llm-systems/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
@@ -84,6 +78,12 @@ The Quran with five Bangla translations, 36,432 hadith, and prayer times for all
 [alibadahfoundation.com](https://alibadahfoundation.com)
 
 </details>
+
+## GitHub activity
+
+<p align="center">
+  <img src="./github-metrics.svg" width="100%" alt="GitHub metrics for Arnobrizwan: contributions, contribution calendar, languages and recent activity">
+</p>
 
 ## More shipped work
 
