@@ -38,6 +38,9 @@ const langTotal = topLangs.reduce((s, [, n]) => s + n, 0);
 const search = async (q) => (await api(`/search/issues?q=${encodeURIComponent(q)}&per_page=1`)).total_count;
 const orcaMerged = await search(`is:pr author:${USER} repo:stablyai/orca is:merged`);
 const orcaOpen = await search(`is:pr author:${USER} repo:stablyai/orca is:open`);
+// Fixes the maintainer landed on main with a Co-authored-by credit.
+const orcaCoauthored = (await api(`/search/commits?q=${encodeURIComponent(`repo:stablyai/orca ${USER}`)}&per_page=1`)).total_count;
+const orcaOnMain = orcaMerged + orcaCoauthored;
 
 // Public contribution calendar (same data as the profile graph).
 const html = await (await fetch(`https://github.com/users/${USER}/contributions`, { headers: { 'User-Agent': 'profile-metrics' } })).text();
@@ -85,7 +88,7 @@ const W = 880, H = 650, F = "font-family=\"'Inter','SF Pro Display',-apple-syste
 const S = F;
 const parts = [];
 parts.push(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">`);
-parts.push(`<title id="t">${USER} GitHub metrics</title><desc id="d">${fmt(totalYear)} contributions in the last year, ${activeDays} active days, ${user.public_repos} public repositories, longest streak ${longest} days.</desc>`);
+parts.push(`<title id="t">${USER} GitHub metrics</title><desc id="d">${fmt(totalYear)} contributions in the last year, ${activeDays} active days, ${user.public_repos} public repositories, ${orcaOnMain} fixes on the Orca main branch (${orcaMerged} merged pull requests, ${orcaCoauthored} co-authored).</desc>`);
 parts.push(`<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes pop{from{opacity:0}to{opacity:1}}.art{animation:float 4.5s ease-in-out infinite}.tile{animation:rise .7s cubic-bezier(.16,1,.3,1) both}.cell{animation:pop .5s ease-out both}.row{animation:rise .6s cubic-bezier(.16,1,.3,1) both}@media (prefers-reduced-motion:reduce){.art,.tile,.cell,.row{animation:none}}</style>`);
 parts.push(`<rect width="${W}" height="${H}" rx="18" fill="${C.cream}"/><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${C.line}"/>`);
 // Header
@@ -97,7 +100,7 @@ parts.push(`<defs><radialGradient id="fade" cx="50%" cy="50%" r="50%"><stop offs
 parts.push(`<image href="data:image/jpeg;base64,${art}" xlink:href="data:image/jpeg;base64,${art}" x="${W - 200}" y="6" width="166" height="134" preserveAspectRatio="xMidYMid slice" mask="url(#artMask)" class="art"/>`);
 parts.push('<g transform="translate(0,46)">');
 // Stat tiles
-const tiles = [[fmt(totalYear), 'contributions, 1 year'], [String(activeDays), 'active days'], [String(user.public_repos), 'public repos'], [String(longest), 'longest streak, days']];
+const tiles = [[fmt(totalYear), 'contributions, 1 year'], [String(activeDays), 'active days'], [String(user.public_repos), 'public repos'], [String(orcaOnMain), 'Orca fixes on main']];
 const tw = (W - 64 - 3 * 12) / 4;
 tiles.forEach(([v, l], i) => {
   const x = 32 + i * (tw + 12);
@@ -157,4 +160,4 @@ parts.push(`<text x="32" y="${H - 20}" ${F} font-size="11" fill="${C.muted}">Pub
 parts.push(`<text x="${W - 32}" y="${H - 20}" text-anchor="end" ${F} font-size="11" fill="${C.muted}">Updated ${updated}</text>`);
 parts.push('</svg>');
 await writeFile(OUT, parts.join('\n') + '\n');
-console.log(JSON.stringify({ totalYear, streak, longest, activeDays, repos: user.public_repos, stars, orcaMerged, orcaOpen, langs: topLangs, recent: rows.length, cells: cells.length }));
+console.log(JSON.stringify({ totalYear, streak, longest, orcaOnMain, orcaCoauthored, activeDays, repos: user.public_repos, stars, orcaMerged, orcaOpen, langs: topLangs, recent: rows.length, cells: cells.length }));

@@ -22,7 +22,7 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 | **15 applied LLM systems** with 497 tests and CI, plus a benchmark on a real local model | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
 | **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
-| **9 fixes in Orca**, an open-source agent IDE: 2 merged PRs, 7 co-authored | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [co-authored commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits) |
+| **Fixes in Orca**, an open-source agent IDE: 2 of my PRs merged, credited co-author on 7 more on main | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [co-authored commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits) |
 
 ## Featured projects
 
@@ -36,7 +36,7 @@ Retrieval, structured output, evaluation, caching, routing, guardrails, streamin
 - The routing gateway was **55.7% cheaper** than always using the large model on the simulated workload, and served all 44 requests during a simulated outage.
 - The evaluation gate passes a small quality drop (-0.087) and blocks a large one (-0.522).
 
-**On a real model.** I also ran the RAG and structured-output systems against qwen2.5:3b, locally through Ollama. All 15 answers cited the right document, all 8 out-of-corpus questions were refused, and all 20 tickets produced schema-valid JSON. The run found a real bug (a model's "insufficient evidence" reply was being turned into an extract), which I fixed with a test. [Full report](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md)
+**On a real model.** I ran the RAG and structured-output systems against qwen2.5:3b, locally through Ollama. 11 of 15 answers contained the exact gold fact, the model declined 2, every answer it gave cited the right document, and all 8 out-of-corpus questions were refused. One citation retry raised the answers that kept the model's own wording from 6 to 12 of 15. All 20 tickets gave schema-valid JSON. The run also found a real bug (a model's "insufficient evidence" reply was being turned into an extract), which I fixed with a test. [Full report](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md)
 
 <a href="https://github.com/Arnobrizwan/applied-llm-systems/actions"><img src="https://github.com/Arnobrizwan/applied-llm-systems/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
 <code>Python</code> <code>pytest</code> <code>RAG</code> <code>LoRA</code> <code>GitHub Actions</code>
@@ -267,7 +267,7 @@ Grades dishes with Gemini Vision and falls back to on-device TFLite.
 
 ## Open source
 
-I fix bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for running coding agents side by side. Nine of my fixes are in its main branch: two as my own merged pull requests, and seven that the maintainer landed with me credited as co-author ([see the commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits)).
+I fix bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for running coding agents side by side. Two of my pull requests are merged, and the maintainer landed seven more of my fixes on the main branch with me credited as co-author ([see the commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits)).
 
 - [#62843](https://github.com/stablyai/orca/pull/62843) (merged): File Explorer Undo no longer reverts an unrelated change after a delete it cannot restore.
 - [#62845](https://github.com/stablyai/orca/pull/62845) (merged): corrected keyboard shortcut docs and a broken link.
