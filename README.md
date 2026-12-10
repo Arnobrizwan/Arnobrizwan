@@ -120,14 +120,14 @@ As part of the team, I worked on the Angular web client and the React Native mob
 </details>
 
 <details>
-<summary><b>Lab Test Management System</b> 🏭 · lab workflow at Hirdaramani · <i>company system</i></summary>
+<summary><b>Lab Test Management System</b> 🏭 · lab workflow at Hirdaramani · <i>company system, in progress</i></summary>
 <br>
 
 Lab tests from request to approval, reporting and payment.
 
 <code>ASP.NET Core</code> <code>CQRS</code> <code>Angular</code> <code>SQL Server</code>
 
-Private company code
+Private company code. For a public sample of how I build this stack, see [LeaveFlow](https://github.com/Arnobrizwan/LeaveFlow).
 
 </details>
 
@@ -180,6 +180,18 @@ Publications, team and recruitment pages.
 </details>
 
 ## Code you can read
+
+<details>
+<summary><b>LeaveFlow</b> · leave requests with manager approval · <i>C#, Angular, 28 tests, CI</i></summary>
+<br>
+
+A small public sample of the stack I use at work. Working-day counting with a Fri/Sat weekend, balance and overlap checks, manager-only approval, and ProblemDetails errors. API tests run the real app in memory with a fake clock.
+
+<code>C#</code> <code>ASP.NET Core 10</code> <code>EF Core</code> <code>Angular 22</code> <code>xUnit</code>
+
+[Repository](https://github.com/Arnobrizwan/LeaveFlow)
+
+</details>
 
 <details>
 <summary><b>Best Auto Rentals</b> · car rental platform · <i>CI, 114 unit tests</i></summary>
