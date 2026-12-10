@@ -21,7 +21,7 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 | :--- | :--- |
 | **15 applied LLM systems** with 494 tests and CI, measured on offline fixtures | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
-| **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [kepzmedical.systems](https://kepzmedical.systems) (staff login only) |
+| **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
 | **Fixes merged upstream** in Orca, an open-source agent IDE | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [#62884](https://github.com/stablyai/orca/pull/62884) |
 
 ## Featured projects
@@ -75,7 +75,13 @@ I built and deployed this system for the medical centre in the Karnaphuli Export
 
 <code>Docker</code> <code>PostgreSQL 16</code> <code>Caddy</code> <code>VPS</code>
 
-[kepzmedical.systems](https://kepzmedical.systems) (staff login) · code is private
+<table><tr>
+<td><img src="assets/kepz-overview.jpg" alt="KEPZ ERP workspace overview with work inbox and workforce summary"></td>
+<td><img src="assets/kepz-payroll.jpg" alt="KEPZ ERP monthly salary runs"></td>
+<td><img src="assets/kepz-leave-bn.jpg" alt="KEPZ ERP leave form in Bangla"></td>
+</tr><tr><td align="center"><sub>Overview</sub></td><td align="center"><sub>Payroll runs</sub></td><td align="center"><sub>Leave, in Bangla</sub></td></tr></table>
+
+[Try the demo](https://demo.kepzmedical.systems/login) (pick a demo role, no sign-up; sample data only) · [kepzmedical.systems](https://kepzmedical.systems) is the live staff system · code is private
 
 </details>
 
@@ -281,5 +287,5 @@ In December 2026 I fixed bugs in [Orca](https://github.com/stablyai/orca), an op
 
 ## Education & credentials
 
-**B.Sc. Software Engineering**, Universiti Teknologi Malaysia, 2022 to 2026<br>
+**B.Sc. Software Engineering**, Universiti Teknologi Malaysia, 2022 to 2027 (final year, completing February 2027)<br>
 **AMD** ROCm Certified Associate (2026) · **AWS** Skill Builder courses on LLMs and prompt engineering (2025) · **IBM** Full Stack Software Developer (2024)
