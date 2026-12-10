@@ -1,3 +1,5 @@
+<p align="center"><a href="https://arnobrizwan.github.io"><img src="banner.jpg" alt="Arnob Rizwan Ahmad, Software & AI Engineer" width="100%"></a></p>
+
 <h1 align="center">Arnob Rizwan Ahmad</h1>
 
 <p align="center">
