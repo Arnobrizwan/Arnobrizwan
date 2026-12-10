@@ -290,4 +290,4 @@ I fix bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for r
 ## Education & credentials
 
 **Bachelor of Computer Science (Software Engineering) with Honours**, Universiti Teknologi Malaysia, 2022 to 2027 (final year, completing February 2027)<br>
-**AMD** ROCm Certified Associate (2026) · **AWS** Skill Builder courses on LLMs and prompt engineering (2025) · **IBM** Full Stack Software Developer (2024)
+**AMD** ROCm Certified Associate (2026) · **AWS** Skill Builder courses on LLMs and prompt engineering (2025) · **IBM** Full Stack Software Developer (2024) · **Microsoft** Azure AI: Azure OpenAI Service, NLP, Document Intelligence (2024)
