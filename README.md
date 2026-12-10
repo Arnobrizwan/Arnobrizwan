@@ -22,7 +22,7 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 | **15 applied LLM systems** with 497 tests and CI, plus a benchmark on a real local model | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
 | **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
-| **Fixes merged upstream** in Orca, an open-source agent IDE | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [#62884](https://github.com/stablyai/orca/pull/62884) |
+| **9 fixes in Orca**, an open-source agent IDE: 2 merged PRs, 7 co-authored | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [co-authored commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits) |
 
 ## Featured projects
 
@@ -132,10 +132,10 @@ Private company code
 </details>
 
 <details>
-<summary><b>ShopLocalr</b> · local-deals mobile app · <i>App Store</i></summary>
+<summary><b>ShopLocalr</b> · local-deals mobile app · <i>App Store, backend contributor</i></summary>
 <br>
 
-Flutter app with QR redemption and offline caching.
+Flutter app with QR redemption and offline caching. I worked on the backend; the app is published by the client.
 
 <code>Flutter</code> <code>Firebase</code>
 
@@ -267,11 +267,11 @@ Grades dishes with Gemini Vision and falls back to on-device TFLite.
 
 ## Open source
 
-In December 2026 I fixed bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for running coding agents side by side.
+I fix bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for running coding agents side by side. Nine of my fixes are in its main branch: two as my own merged pull requests, and seven that the maintainer landed with me credited as co-author ([see the commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits)).
 
 - [#62843](https://github.com/stablyai/orca/pull/62843) (merged): File Explorer Undo no longer reverts an unrelated change after a delete it cannot restore.
 - [#62845](https://github.com/stablyai/orca/pull/62845) (merged): corrected keyboard shortcut docs and a broken link.
-- [#62884](https://github.com/stablyai/orca/pull/62884) (merged, co-author): Draw Undo now stays on the page it belongs to. The maintainer finished the PR and credited me.
+- Co-authored, Oct to Dec 2026: Draw Undo scoped to its own pane, Enter/Space on focused tabs, find-bar Enter stepping twice, terminal split ratio during zoom, removed browser-history rows coming back, folder links surviving refresh, and Alt+Arrow on Windows terminals.
 
 ## Stack
 
