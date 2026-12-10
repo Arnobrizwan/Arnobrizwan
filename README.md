@@ -19,7 +19,7 @@ I'm a software engineer in Chittagong, Bangladesh. At **Hirdaramani Bangladesh**
 
 | What | Evidence |
 | :--- | :--- |
-| **15 applied LLM systems** with 494 tests and CI, measured on offline fixtures | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) |
+| **15 applied LLM systems** with 497 tests and CI, plus a benchmark on a real local model | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
 | **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
 | **Fixes merged upstream** in Orca, an open-source agent IDE | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [#62884](https://github.com/stablyai/orca/pull/62884) |
@@ -35,6 +35,8 @@ Retrieval, structured output, evaluation, caching, routing, guardrails, streamin
 - Reranking lifted retrieval recall@1 from **0.67 to 0.93**.
 - The routing gateway was **55.7% cheaper** than always using the large model on the simulated workload, and served all 44 requests during a simulated outage.
 - The evaluation gate passes a small quality drop (-0.087) and blocks a large one (-0.522).
+
+**On a real model.** I also ran the RAG and structured-output systems against qwen2.5:3b, locally through Ollama. All 15 answers cited the right document, all 8 out-of-corpus questions were refused, and all 20 tickets produced schema-valid JSON. The run found a real bug (a model's "insufficient evidence" reply was being turned into an extract), which I fixed with a test. [Full report](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md)
 
 <a href="https://github.com/Arnobrizwan/applied-llm-systems/actions"><img src="https://github.com/Arnobrizwan/applied-llm-systems/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
 <code>Python</code> <code>pytest</code> <code>RAG</code> <code>LoRA</code> <code>GitHub Actions</code>
