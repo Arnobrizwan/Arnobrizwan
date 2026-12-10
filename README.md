@@ -19,7 +19,7 @@ I'm a software engineer in Chattogram, Bangladesh. I work full-time at **Hirdara
 
 | What | Evidence |
 | :--- | :--- |
-| **15 applied LLM systems** with 497 tests and CI, plus a benchmark on a real local model | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) |
+| **15 applied LLM systems** with 503 tests and CI, plus benchmarks on a real local model, including RAG vs plain BM25 on held-out questions | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) · [RAG vs BM25](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/heldout-qwen2.5-3b.md) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
 | **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
 | **Fixes in Orca**, an open-source agent IDE: 2 of my PRs merged, credited co-author on 7 more on main | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [co-authored commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits) |
