@@ -84,7 +84,7 @@ const recentRepos = own.filter((r) => r.pushed_at).sort((a, b) => b.pushed_at.lo
 const W = 880, H = 650, F = "font-family=\"'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif\"";
 const S = F;
 const parts = [];
-parts.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">`);
+parts.push(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">`);
 parts.push(`<title id="t">${USER} GitHub metrics</title><desc id="d">${fmt(totalYear)} contributions in the last year, ${activeDays} active days, ${user.public_repos} public repositories, longest streak ${longest} days.</desc>`);
 parts.push(`<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes pop{from{opacity:0}to{opacity:1}}.art{animation:float 4.5s ease-in-out infinite}.tile{animation:rise .7s cubic-bezier(.16,1,.3,1) both}.cell{animation:pop .5s ease-out both}.row{animation:rise .6s cubic-bezier(.16,1,.3,1) both}@media (prefers-reduced-motion:reduce){.art,.tile,.cell,.row{animation:none}}</style>`);
 parts.push(`<rect width="${W}" height="${H}" rx="18" fill="${C.cream}"/><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${C.line}"/>`);
@@ -94,14 +94,14 @@ parts.push(`<text x="32" y="76" ${S} font-size="30" font-weight="500" letter-spa
 parts.push(`<text x="32" y="104" ${F} font-size="13.5" fill="${C.muted}">@${USER} · on GitHub since ${new Date(user.created_at).getFullYear()}</text>`);
 const art = (await readFile(new URL('./art-3d.jpg', import.meta.url))).toString('base64');
 parts.push(`<defs><radialGradient id="fade" cx="50%" cy="50%" r="50%"><stop offset="62%" stop-color="#fff"/><stop offset="100%" stop-color="#000"/></radialGradient><mask id="artMask"><rect x="${W - 200}" y="6" width="166" height="134" fill="url(#fade)"/></mask></defs>`);
-parts.push(`<image href="data:image/jpeg;base64,${art}" x="${W - 200}" y="6" width="166" height="134" preserveAspectRatio="xMidYMid slice" mask="url(#artMask)" class="art"/>`);
+parts.push(`<image href="data:image/jpeg;base64,${art}" xlink:href="data:image/jpeg;base64,${art}" x="${W - 200}" y="6" width="166" height="134" preserveAspectRatio="xMidYMid slice" mask="url(#artMask)" class="art"/>`);
 parts.push('<g transform="translate(0,46)">');
 // Stat tiles
 const tiles = [[fmt(totalYear), 'contributions, 1 year'], [String(activeDays), 'active days'], [String(user.public_repos), 'public repos'], [String(longest), 'longest streak, days']];
 const tw = (W - 64 - 3 * 12) / 4;
 tiles.forEach(([v, l], i) => {
   const x = 32 + i * (tw + 12);
-  parts.push(`<g class="tile" style="animation-delay:${i * 90}ms">`);
+  parts.push(`<g class="tile" style="animation-delay:${i * 60}ms">`);
   parts.push(`<rect x="${x}" y="96" width="${tw}" height="74" rx="12" fill="${C.paper}" stroke="${C.line}"/>`);
   parts.push(`<text x="${x + 16}" y="132" ${S} font-size="27" font-weight="400" letter-spacing="-0.6" fill="${i === 3 ? C.terra : C.ink}">${esc(v)}</text>`);
   parts.push(`<text x="${x + 16}" y="155" ${F} font-size="11.5" fill="${C.muted}">${esc(l)}</text>`);
@@ -115,7 +115,7 @@ if (cells.length) {
   const size = 11, gap = 3;
   cells.forEach((c, i) => {
     const idx = i + startDow, col = Math.floor(idx / 7), row = idx % 7;
-    parts.push(`<rect x="${(32 + col * (size + gap)).toFixed(1)}" y="${(220 + row * (size + gap)).toFixed(1)}" width="${size}" height="${size}" rx="2" fill="${LEVELS[c.level] || LEVELS[0]}" class="cell" style="animation-delay:${400 + col * 22}ms"/>`);
+    parts.push(`<rect x="${(32 + col * (size + gap)).toFixed(1)}" y="${(220 + row * (size + gap)).toFixed(1)}" width="${size}" height="${size}" rx="2" fill="${LEVELS[c.level] || LEVELS[0]}" class="cell" style="animation-delay:${200 + col * 6}ms"/>`);
   });
   let lastMonth = '';
   cells.forEach((c, i) => {
@@ -142,7 +142,7 @@ parts.push(`<text x="${ax}" y="${ly}" ${F} font-size="13.5" font-weight="500" fi
 const rows = recent.length ? recent : recentRepos.map((r) => ['Updated', r.full_name, r.pushed_at]);
 rows.slice(0, 5).forEach(([verb, text, when], i) => {
   const y = ly + 30 + i * 30;
-  parts.push(`<g class="row" style="animation-delay:${900 + i * 120}ms">`);
+  parts.push(`<g class="row" style="animation-delay:${300 + i * 60}ms">`);
   const t = text.length > 44 ? text.slice(0, 43) + '…' : text;
   parts.push(`<rect x="${ax}" y="${y - 15}" width="${W - 32 - ax}" height="24" rx="7" fill="${C.paper}" stroke="${C.line}"/>`);
   parts.push(`<text x="${ax + 12}" y="${y + 1}" ${F} font-size="11.5" fill="${C.ink2}"><tspan font-weight="500" fill="${verb === 'Merged' ? C.terra : C.terraD}">${esc(verb)}</tspan> ${esc(t)}</text>`);
