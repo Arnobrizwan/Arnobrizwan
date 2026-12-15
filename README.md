@@ -22,7 +22,7 @@ I'm a software engineer in Chattogram, Bangladesh. I work full-time at **Hirdara
 | **15 applied LLM systems** with 503 tests and CI, plus benchmarks on a real local model, including RAG vs plain BM25 on held-out questions | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) · [RAG vs BM25](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/heldout-qwen2.5-3b.md) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
 | **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
-| **Fixes in Orca**, an open-source agent IDE: 2 of my PRs merged, credited co-author on 7 more on main | [#62843](https://github.com/stablyai/orca/pull/62843) · [#62845](https://github.com/stablyai/orca/pull/62845) · [co-authored commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits) |
+| **56 contributions to Orca**, an open-source agent IDE: 46 merged PRs and 10 additional co-authored fixes | [Merged PRs](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AArnobrizwan+is%3Amerged) · [Co-authored fixes](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan+author%3Anwparker&type=commits) |
 
 ## Featured projects
 
@@ -281,11 +281,11 @@ Grades dishes with Gemini Vision and falls back to on-device TFLite.
 
 ## Open source
 
-I fix bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for running coding agents side by side. Two of my pull requests are merged, and the maintainer landed seven more of my fixes on the main branch with me credited as co-author ([see the commits](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&type=commits)).
+I fix bugs in [Orca](https://github.com/stablyai/orca), an open-source IDE for running coding agents side by side. I've contributed **56 fixes and improvements**: [46 of my pull requests were merged](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AArnobrizwan+is%3Amerged), and 10 additional fixes landed on main with me [credited as co-author](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan+author%3Anwparker&type=commits).
 
-- [#62843](https://github.com/stablyai/orca/pull/62843) (merged): File Explorer Undo no longer reverts an unrelated change after a delete it cannot restore.
-- [#62845](https://github.com/stablyai/orca/pull/62845) (merged): corrected keyboard shortcut docs and a broken link.
-- Co-authored, Oct to Dec 2026: Draw Undo scoped to its own pane, Enter/Space on focused tabs, find-bar Enter stepping twice, terminal split ratio during zoom, removed browser-history rows coming back, folder links surviving refresh, and Alt+Arrow on Windows terminals.
+- [#65249](https://github.com/stablyai/orca/pull/65249): preserve unstaged edits when discarding staged changes.
+- [#67372](https://github.com/stablyai/orca/pull/67372): resolve Python imports in the same order as CPython.
+- [#65820](https://github.com/stablyai/orca/pull/65820): handle repeat mobile notifications and prevent two screens from claiming the same shell pane.
 
 ## Stack
 
