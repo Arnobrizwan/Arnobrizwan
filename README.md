@@ -21,7 +21,7 @@ I'm a software engineer in Chattogram, Bangladesh. I work full-time at **Hirdara
 | :--- | :--- |
 | **15 applied LLM systems** with 503 tests and CI, plus benchmarks on a real local model, including RAG vs plain BM25 on held-out questions | [Repository](https://github.com/Arnobrizwan/applied-llm-systems) · [Run them live](https://applied-llm-systems.vercel.app) · [Benchmark](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md) · [RAG vs BM25](https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/heldout-qwen2.5-3b.md) |
 | **Financing platform in production** with portals for customers, staff, agents and bankers | [aturrr.com](https://aturrr.com) |
-| **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [Try the public demo](https://demo.kepzmedical.systems/login) (one-tap demo accounts) |
+| **Hospital staff ERP I built and deployed** for the KEPZ Medical Centre | [kepzmedical.systems](https://kepzmedical.systems) (staff login only) · [Screenshots](#featured-projects) |
 | **56 contributions to Orca**, an open-source agent IDE: 46 merged PRs and 10 additional co-authored fixes | [Merged PRs](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AArnobrizwan+is%3Amerged) · [Co-authored fixes](https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan+author%3Anwparker&type=commits) |
 
 ## Featured projects
@@ -83,7 +83,7 @@ I built and deployed this system for the medical centre in the Karnaphuli Export
 <td><img src="assets/kepz-leave-bn.jpg" alt="KEPZ ERP leave form in Bangla"></td>
 </tr><tr><td align="center"><sub>Overview</sub></td><td align="center"><sub>Payroll runs</sub></td><td align="center"><sub>Leave, in Bangla</sub></td></tr></table>
 
-[Try the demo](https://demo.kepzmedical.systems/login) (pick a demo role, no sign-up; sample data only) · [kepzmedical.systems](https://kepzmedical.systems) is the live staff system · code is private
+[kepzmedical.systems](https://kepzmedical.systems) is the live staff system (staff login only) · screenshots show sample data · code is private
 
 </details>
 
